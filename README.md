@@ -24,13 +24,13 @@ I'm a passionate Full Stack Developer with expertise in building scalable web ap
 ## 🌟 Projects & Contributions
   
 - **Freelance Work**
-  - **[Upwork Profile](https://www.upwork.com/freelancers/~01c35e3e51b1a643ab?mp_source=share)**
+  - **[Upwork Profile](https://www.upwork.com/freelancers/syeda382)**
   - Available for freelance opportunities on Upwork.
 
 ## 📫 How to Reach Me
 
-- **LinkedIn:** [Nabeel Arbab Ahmed](https://www.linkedin.com/in/nabeel-arbab-ahmed-091861120/)
-- **Email:** [nabeelirbab@gmail.com](mailto:nabeelirbab@gmail.com)
+- **LinkedIn:** [Syed Abdullah Hussain]([https://www.linkedin.com/in/nabeel-arbab-ahmed-091861120/](https://www.linkedin.com/in/syed-abdullah-hussain-bb21233bb/))
+- **Email:** [syedabdullahh63@gmail.com](mailto:syedabdullahh63@gmail.com)
 
 ## 💼 Experience
 
@@ -38,7 +38,7 @@ I have worked on multiple full-stack projects where I have handled everything fr
 
 ## 📊 GitHub Stats & Insights
 
-![Nabeel's GitHub Stats](https://github-readme-stats.vercel.app/api?username=nabeelirbab&show_icons=true&theme=radical)
+![Syed's GitHub Stats](https://github-readme-stats.vercel.app/api?username=nabeelirbab&show_icons=true&theme=radical)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nabeelirbab&layout=compact&theme=radical)
 ![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=nabeelirbab&theme=radical)
 
